@@ -55,3 +55,18 @@ footer{background:var(--navy-950);color:var(--slate-300);padding:1.6rem 0;margin
 .footer-links{display:flex;gap:1.25rem}.footer-links a{color:var(--accent);font-weight:600;text-decoration:none}.footer-links a:hover{text-decoration:underline}
 @media (max-width:600px){.hero{padding:3rem 0 2.5rem}.card{padding:1.15rem 1.2rem}.button{flex:1 1 auto;text-align:center}.timeline{padding-left:1.25rem}.quest::before{left:-1.31rem}.xp-grid{padding:1.2rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.xp-fill{width:var(--xp)}.cursor{display:none}}
+
+/* Skill badges + contact */
+.skill-badges{list-style:none;display:flex;flex-wrap:wrap;gap:.7rem}
+.skill-badges li{padding:.65rem 1.25rem;border-radius:999px;background:linear-gradient(135deg,var(--navy-900),var(--navy-700));color:#fff;font-weight:600;font-size:.98rem;border:1px solid rgba(94,168,230,.45);box-shadow:0 4px 14px rgba(15,34,64,.18);cursor:default;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
+.skill-badges li:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 12px 24px rgba(15,34,64,.28);background:linear-gradient(135deg,var(--navy-700),#14507a)}
+.skill-badges li.learning{background:linear-gradient(135deg,#92400e,#b45309);border-color:rgba(251,191,36,.6)}
+.skill-badges li.learning span{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fde68a;margin-left:.35rem}
+.contact-card{text-align:left}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.3rem}
+.contact-button{font-size:1.02rem;padding:.85rem 1.7rem}
+.contact-email{background:var(--accent);color:var(--navy-950)}
+.contact-email:hover{background:var(--navy-900);color:#fff}
+.contact-linkedin{background:var(--navy-900);color:#fff}
+.contact-linkedin:hover{background:#14507a;color:#fff}
+@media (max-width:600px){.contact-actions{flex-direction:column}.contact-button{text-align:center;width:100%}}
