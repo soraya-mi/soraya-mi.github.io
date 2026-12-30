@@ -5,77 +5,100 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Soraya Mehrabi — Senior Front-End Developer building web products with React, TypeScript and Next.js.">
   <title>Soraya Mehrabi — Senior Front-End Developer</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <header class="hero">
-    <div class="container">
-      <p class="eyebrow">Hello, I am</p>
-      <h1>Soraya Mehrabi</h1>
-      <p class="role">Senior Front-End Developer</p>
-      <p class="summary">4.5+ years building web products with React, TypeScript and Next.js; front-end architecture and performance; currently building toward full-stack engineering with Node.js.</p>
-      <nav class="links" aria-label="Profiles">
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Hello, I am</p>
+      <h1 class="reveal">Soraya Mehrabi</h1>
+      <p class="role reveal">Senior Front-End Developer</p>
+      <p class="rotator reveal" aria-label="React, TypeScript, Next.js, front-end architecture, performance">
+        <span class="rotator-prefix">Building with</span>
+        <span class="rotator-word" id="rotator-word">React</span><span class="cursor" aria-hidden="true"></span>
+      </p>
+      <p class="summary reveal">4.5+ years building web products with React, TypeScript and Next.js; front-end architecture and performance; currently building toward full-stack engineering with Node.js.</p>
+      <nav class="links reveal" aria-label="Profiles">
         <a class="button button-primary" href="https://www.linkedin.com/in/soraya-mehrabi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="button button-ghost" href="https://github.com/soraya-mi" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
+      <ul class="badges reveal" aria-label="Highlights">
+        <li><span class="badge-icon" aria-hidden="true">★</span> 4.5+ years of experience</li>
+        <li><span class="badge-icon" aria-hidden="true">⚡</span> Vite migration lead</li>
+        <li><span class="badge-icon" aria-hidden="true">◆</span> Intern mentor</li>
+      </ul>
     </div>
   </header>
 
   <main class="container">
     <section aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
+      <h2 id="experience-heading" class="reveal">Experience</h2>
+      <p class="section-note reveal">The journey so far — each role, a level up.</p>
 
-      <article class="card">
-        <div class="card-header">
-          <h3>Senior Front-End Developer · Dotin</h3>
-          <p class="date">Sep 2023 – Present</p>
-        </div>
-        <p>Working on <strong>Padia</strong>, an education platform for schools, students and teachers.</p>
-        <ul>
-          <li>Migrated a production front-end from Create React App to Vite and React 18.</li>
-          <li>Standardized code quality with TypeScript and custom ESLint rules.</li>
-          <li>Refactored legacy components for better performance and maintainability.</li>
-          <li>Mentored front-end interns.</li>
-        </ul>
-      </article>
+      <div class="timeline">
+        <article class="card quest reveal">
+          <span class="level-badge">Level 3</span>
+          <div class="card-header">
+            <h3>Senior Front-End Developer · Dotin</h3>
+            <p class="date">Sep 2023 – Present</p>
+          </div>
+          <p>Working on <strong>Padia</strong>, an education platform for schools, students and teachers.</p>
+          <ul>
+            <li>Migrated a production front-end from Create React App to Vite and React 18.</li>
+            <li>Standardized code quality with TypeScript and custom ESLint rules.</li>
+            <li>Refactored legacy components for better performance and maintainability.</li>
+            <li>Mentored front-end interns.</li>
+          </ul>
+          <p class="quest-reward">Milestones unlocked: Vite migration · TypeScript/ESLint standards · Mentoring</p>
+        </article>
 
-      <article class="card">
-        <div class="card-header">
-          <h3>Front-End Developer · Jast Startup</h3>
-          <p class="date">Dec 2022 – Aug 2023</p>
-        </div>
-        <p>Built health-platform features, including custom voice and video players and map integrations.</p>
-      </article>
+        <article class="card quest reveal">
+          <span class="level-badge">Level 2</span>
+          <div class="card-header">
+            <h3>Front-End Developer · Jast Startup</h3>
+            <p class="date">Dec 2022 – Aug 2023</p>
+          </div>
+          <p>Built health-platform features, including custom voice and video players and map integrations.</p>
+          <p class="quest-reward">Milestones unlocked: Custom media players · Map integrations</p>
+        </article>
 
-      <article class="card">
-        <div class="card-header">
-          <h3>Front-End Developer · Navax Studio</h3>
-          <p class="date">Mar – Dec 2022</p>
-        </div>
-        <p>Built React and Next.js interfaces, including drag-and-drop website-builder modules.</p>
-      </article>
+        <article class="card quest reveal">
+          <span class="level-badge">Level 1</span>
+          <div class="card-header">
+            <h3>Front-End Developer · Navax Studio</h3>
+            <p class="date">Mar – Dec 2022</p>
+          </div>
+          <p>Built React and Next.js interfaces, including drag-and-drop website-builder modules.</p>
+          <p class="quest-reward">Milestones unlocked: React &amp; Next.js foundations · Drag-and-drop modules</p>
+        </article>
+      </div>
     </section>
 
     <section aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Skills</h2>
-      <ul class="skills">
-        <li>React</li>
-        <li>TypeScript</li>
-        <li>Next.js</li>
-        <li>Redux</li>
-        <li>Zustand</li>
-        <li>TanStack Query</li>
-        <li>Material-UI</li>
-        <li>Tailwind CSS</li>
-        <li>Vite</li>
-        <li>REST APIs</li>
-        <li>Git</li>
-      </ul>
+      <h2 id="skills-heading" class="reveal">Skills</h2>
+      <p class="section-note reveal">Experience points earned along the way.</p>
+      <div class="xp-grid">
+        <div class="xp reveal"><div class="xp-head"><span>React</span><span class="xp-value">95 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:95%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>TypeScript</span><span class="xp-value">95 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:95%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Next.js</span><span class="xp-value">90 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:90%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Vite</span><span class="xp-value">90 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:90%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Git</span><span class="xp-value">90 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:90%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Redux</span><span class="xp-value">85 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:85%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Zustand</span><span class="xp-value">85 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:85%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Material-UI</span><span class="xp-value">85 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:85%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>Tailwind CSS</span><span class="xp-value">85 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:85%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>REST APIs</span><span class="xp-value">85 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:85%"></div></div></div>
+        <div class="xp reveal"><div class="xp-head"><span>TanStack Query</span><span class="xp-value">80 XP</span></div><div class="xp-track"><div class="xp-fill" style="--xp:80%"></div></div></div>
+        <div class="xp xp-progress reveal"><div class="xp-head"><span>Node.js</span><span class="xp-value">In progress</span></div><div class="xp-track"><div class="xp-fill" style="--xp:45%"></div></div></div>
+      </div>
     </section>
 
     <section aria-labelledby="education-heading">
-      <h2 id="education-heading">Education</h2>
-      <article class="card">
+      <h2 id="education-heading" class="reveal">Education</h2>
+      <article class="card reveal">
         <h3>BSc Computer Engineering</h3>
         <p>University of Isfahan</p>
       </article>
@@ -91,5 +114,6 @@
       </p>
     </div>
   </footer>
+  <script src="script.js?v=1" defer></script>
 </body>
 </html>
