@@ -70,3 +70,9 @@ footer{background:var(--navy-950);color:var(--slate-300);padding:1.6rem 0;margin
 .contact-linkedin{background:var(--navy-900);color:#fff}
 .contact-linkedin:hover{background:#14507a;color:#fff}
 @media (max-width:600px){.contact-actions{flex-direction:column}.contact-button{text-align:center;width:100%}}
+
+.contact-email-text{margin-top:1rem;font-weight:600;color:var(--navy-900);word-break:break-all}
+.contact-email-text a{color:#14507a}
+.contact-copy{background:#fff;color:var(--navy-900);border:2px solid var(--navy-900);font-family:inherit;cursor:pointer}
+.contact-copy:hover{background:var(--navy-900);color:#fff}
+.copy-feedback{min-height:1.6em;margin-top:.7rem;font-weight:600;color:#15803d}
