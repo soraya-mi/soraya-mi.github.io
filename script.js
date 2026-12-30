@@ -51,3 +51,44 @@
   }
   setTimeout(tick, 1800);
 })();
+
+// Copy email button (contact section).
+(function () {
+  var button = document.getElementById("copy-email");
+  var feedback = document.getElementById("copy-feedback");
+  if (!button) return;
+  var email = button.getAttribute("data-email") || "sorayami79@gmail.com";
+  var originalLabel = button.textContent;
+  var resetTimer = null;
+  function showCopied() {
+    button.textContent = "Copied";
+    if (feedback) feedback.textContent = "Copied: " + email;
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(function () {
+      button.textContent = originalLabel;
+      if (feedback) feedback.textContent = "";
+    }, 2500);
+  }
+  function fallbackCopy() {
+    var textarea = document.createElement("textarea");
+    textarea.value = email;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.select();
+    textarea.setSelectionRange(0, email.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(textarea);
+    if (ok) { showCopied(); }
+    else if (feedback) { feedback.textContent = "Copy this email: " + email; }
+  }
+  button.addEventListener("click", function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(showCopied, fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+})();
