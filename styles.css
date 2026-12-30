@@ -76,3 +76,8 @@ footer{background:var(--navy-950);color:var(--slate-300);padding:1.6rem 0;margin
 .contact-copy{background:#fff;color:var(--navy-900);border:2px solid var(--navy-900);font-family:inherit;cursor:pointer}
 .contact-copy:hover{background:var(--navy-900);color:#fff}
 .copy-feedback{min-height:1.6em;margin-top:.7rem;font-weight:600;color:#15803d}
+
+.skill-group-title{font-size:1.05rem;color:var(--navy-900);margin:1.6rem 0 .8rem;text-transform:uppercase;letter-spacing:.08em}
+.skill-group-title:first-of-type{margin-top:.4rem}
+.ai-badges li{background:linear-gradient(135deg,#14507a,#0e7490);border-color:rgba(125,211,252,.55)}
+.ai-badges li:hover{background:linear-gradient(135deg,#0e7490,#155e75)}
